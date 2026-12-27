@@ -1,0 +1,19 @@
+# Altium Designer temporary & backup files
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.SchDocPreview
+*.PcbDocPreview
+*.PrjPcbStructure
+*.SchDoc.htm
+*.PcbDoc.htm
+*.LOG
+*.LDP
+*.DRR
+*.EXTREP
+*.REP
+*.tmp
+*.bak
+~$*
+Thumbs.db
