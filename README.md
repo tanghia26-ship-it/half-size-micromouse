@@ -19,14 +19,4 @@ Custom bare-IC schematic design for a compact Half-Size Micromouse (no commercia
 - `encoder-board/` — Magnetic encoder daughterboard (`MT6701CT-AKD-R`)
 - `pdf/` — Exported Smart PDF schematics for quick browser viewing
 
-## Quick Preview (PDF)
 
-- [Mainboard Schematic (Rev 1.0)](./pdf/Mainboard_Schematic_v1.0.pdf)
-- [Encoder Daughterboard Schematic (Rev 1.0)](./pdf/Encoder_Schematic_v1.0.pdf)
-
-## Project Progress
-
-- [x] Component selection & bare-IC architecture design (39 × 55 mm target)
-- [x] Full Schematic capture & ERC/pinout verification
-- [ ] 4-Layer PCB Layout & DRC
-- [ ] Fabrication, assembly & hardware bring-up
