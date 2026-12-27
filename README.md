@@ -1,4 +1,4 @@
-# Half-Size Micromouse Hardware Design (39 × 55 mm)
+# Half-Size Micromouse Hardware Design
 
 Custom bare-IC schematic design for a compact Half-Size Micromouse (no commercial breakout modules), designed in **Altium Designer**.
 
